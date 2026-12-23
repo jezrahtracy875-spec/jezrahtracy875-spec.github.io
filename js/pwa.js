@@ -1,7 +1,7 @@
 /* The Wisdom Well home-screen app helpers: offline service worker + "new lessons" notice,
    Back up / Restore in Settings.  Nothing here changes the approved design. */
 (function () {
-  var VERSION = 'gh-910981e3f5';
+  var VERSION = 'gh-9a494850fe';
   window.WW_APP_VERSION = VERSION;
   function el(h) { var d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; }
   function css(t) { var s = document.createElement('style'); s.textContent = t; document.head.appendChild(s); }

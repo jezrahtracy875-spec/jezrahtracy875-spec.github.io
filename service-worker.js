@@ -1,7 +1,7 @@
 /* The Wisdom Well offline service worker.  Precaches the whole app (every lesson included) on first open,
    then serves it from the phone with no network needed.  A new version waits until the user taps
    "New lessons available" (the page sends SKIP_WAITING), so nothing changes in the middle of reading. */
-const VERSION = 'gh-910981e3f5';
+const VERSION = 'gh-9a494850fe';
 const CACHE = 'wisdom-well-' + VERSION;
 const PRECACHE = [
  "./",
