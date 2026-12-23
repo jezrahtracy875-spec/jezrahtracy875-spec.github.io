@@ -1,0 +1,52 @@
+/* The Wisdom Well image themes (Jezrah's 12 picture themes, 2026-12-21).
+   Only active while an image theme is chosen (.app.wwt-on); Classic / the built-in
+   colour themes keep the approved look untouched.  Colours come from
+   src/themes/theme-library.json via CSS variables set in themes.js. */
+
+/* fixed picture layer behind the app (the page's own image), scrim sits on #app */
+#wwt-bg{position:fixed;inset:0;z-index:0;background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0;pointer-events:none;transition:opacity .35s ease}
+#wwt-bg.on{opacity:1}
+.app.wwt-on{z-index:1}
+@media (prefers-reduced-motion:reduce){#wwt-bg{transition:none}}
+
+/* side panel + top bar take the theme's menu / glass colours */
+.app.wwt-on[data-wwt] #wwm-panel{background-color:var(--wwt-menu);background-image:none}
+.app.wwt-on .wwm-ic{color:var(--ink)}
+.app.wwt-on .wwm-item.on{box-shadow:inset 3px 0 0 var(--acc),0 0 14px var(--wwt-glow)}
+.app.wwt-on .wwm-item.on .wwm-ic{border-color:var(--acc);box-shadow:0 0 10px var(--wwt-glow)}
+
+/* Academy: mandala art itself is unchanged; the panel behind it goes glassy so the
+   academy picture shows through, text follows the theme, petals get the theme glow */
+.app.wwt-on #ww{--fg:var(--wwt-text);--mut:var(--wwt-muted);--card:var(--wwt-card);--ac:var(--acc);--gold:var(--acc);--bd:var(--edge);background:transparent}
+.app.wwt-on #ww .mm{background:radial-gradient(circle at 50% 50%,var(--wwt-glow),transparent 68%)}
+.app.wwt-on #ww h1{color:var(--acc)}
+
+/* Healing Journey panel becomes theme glass (its own layout/colours otherwise stay) */
+.app.wwt-on #hj{background:var(--wwt-card)}
+
+/* form fields follow the theme (the binder's white paper keeps its own ink) */
+.app.wwt-on input,.app.wwt-on select,.app.wwt-on textarea{background:var(--wwt-card);color:var(--ink);border-color:var(--edge)}
+.app.wwt-on .paper input,.app.wwt-on .paper textarea{background:transparent;color:#3a3340;border-color:#e4dfe8}
+
+/* Dashboard hero picture */
+.wwt-hero{display:block;height:148px;border-radius:12px;margin:2px 0 10px;background-size:cover;background-position:center;border:1px solid var(--edge);box-shadow:0 8px 22px rgba(40,25,70,.18)}
+
+/* Themes page gallery: Classic + the 12 picture themes */
+.wwt-gallery{grid-column:1/-1;min-width:0}
+.wwt-gallery h4{margin:0 0 2px;font-size:22px}
+.wwt-gallery .wwt-sub{color:var(--soft);font-size:13px;margin:0 0 10px;line-height:1.4}
+.wwt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.wwt-card{padding:0;overflow:hidden;text-align:left;border-radius:16px;border:2px solid transparent;background:var(--glass);color:var(--ink);font-family:inherit;cursor:pointer;min-width:0;-webkit-tap-highlight-color:transparent}
+.wwt-card img{display:block;width:100%;height:92px;object-fit:cover}
+.wwt-card .wwt-classic-img{display:block;height:92px;background:radial-gradient(circle at 75% 15%,rgba(255,255,255,.95),transparent 42%),radial-gradient(circle at 15% 85%,rgba(255,228,236,.9),transparent 48%),linear-gradient(135deg,#f3eef2,#e7e9ef)}
+.wwt-card .wwt-body{display:block;padding:8px 10px 10px}
+.wwt-card .wwt-name{display:block;font-size:15px;font-weight:700;line-height:1.2;overflow-wrap:break-word}
+.wwt-card .wwt-mood{display:block;font-size:12px;color:var(--soft);line-height:1.35;margin-top:3px}
+.wwt-card .wwt-mode{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.wwt-card.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 8px 22px rgba(40,25,70,.20)}
+.wwt-card.on .wwt-mode{color:var(--acc);font-weight:700}
+.wwt-card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* Settings theme-library tiles: picture preview for the image themes */
+.app .tt.wwt-tile .tp{background-size:cover;background-position:center}
+.app .tt.wwt-tile .tp i,.app .tt.wwt-tile .tp b{display:none}

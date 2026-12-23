@@ -1,0 +1,314 @@
+[
+ {
+  "id": "sky-bubbles",
+  "name": "Sky Bubbles",
+  "mood": "Airy powder-blue sky, pearly bubbles and white blossoms — light and calm.",
+  "mode": "light",
+  "colors": {
+   "text": "#1f3550",
+   "muted": "#4a6380",
+   "card": "rgba(255,255,255,.74)",
+   "accent": "#3b7fb3",
+   "menu": "rgba(236,245,252,.90)",
+   "mandalaGlow": "#9fd3ff",
+   "scrim": "rgba(240,247,253,.50)"
+  },
+  "thumb": "thumbs/sky-bubbles.webp",
+  "backgrounds": {
+   "dashboard": "images/01.webp",
+   "academy": "images/82.webp",
+   "binder": "images/03.webp",
+   "agenda": "images/04.webp",
+   "moodboard": "images/23.webp",
+   "healing": "images/21.webp",
+   "studio": "images/02.webp",
+   "settings": "images/03.webp"
+  }
+ },
+ {
+  "id": "spring-mist",
+  "name": "Spring Mist",
+  "mood": "Painterly peach and pink blossoms drifting on soft aqua — fresh and gentle.",
+  "mode": "light",
+  "colors": {
+   "text": "#24373a",
+   "muted": "#4d6366",
+   "card": "rgba(250,253,253,.76)",
+   "accent": "#b8553c",
+   "menu": "rgba(240,250,250,.90)",
+   "mandalaGlow": "#ffc2a8",
+   "scrim": "rgba(238,248,248,.50)"
+  },
+  "thumb": "thumbs/spring-mist.webp",
+  "backgrounds": {
+   "dashboard": "images/208.webp",
+   "academy": "images/57.webp",
+   "binder": "images/206.webp",
+   "agenda": "images/205.webp",
+   "moodboard": "images/207.webp",
+   "healing": "images/210.webp",
+   "studio": "images/222.webp",
+   "settings": "images/40.webp"
+  }
+ },
+ {
+  "id": "cotton-candy",
+  "name": "Cotton Candy Dreamland",
+  "mood": "Pastel 3D fantasy lands, rainbow waterfalls and pink clouds — playful and sweet.",
+  "mode": "light",
+  "colors": {
+   "text": "#4a2c4f",
+   "muted": "#6e5072",
+   "card": "rgba(255,248,252,.76)",
+   "accent": "#c24f8a",
+   "menu": "rgba(255,240,249,.90)",
+   "mandalaGlow": "#ffb3e1",
+   "scrim": "rgba(255,244,250,.50)"
+  },
+  "thumb": "thumbs/cotton-candy.webp",
+  "backgrounds": {
+   "dashboard": "images/10.webp",
+   "academy": "images/126.webp",
+   "binder": "images/11.webp",
+   "agenda": "images/17.webp",
+   "moodboard": "images/13.webp",
+   "healing": "images/127.webp",
+   "studio": "images/19.webp",
+   "settings": "images/12.webp"
+  }
+ },
+ {
+  "id": "vintage-rose",
+  "name": "Vintage Rose Garden",
+  "mood": "Cream wallpaper roses, sage leaves and pressed flowers — cozy and timeless.",
+  "mode": "light",
+  "colors": {
+   "text": "#3d2e2a",
+   "muted": "#6b5850",
+   "card": "rgba(253,248,240,.84)",
+   "accent": "#a14b55",
+   "menu": "rgba(250,244,234,.92)",
+   "mandalaGlow": "#e8b4a8",
+   "scrim": "rgba(252,247,238,.55)"
+  },
+  "thumb": "thumbs/vintage-rose.webp",
+  "backgrounds": {
+   "dashboard": "images/34.webp",
+   "academy": "images/233.webp",
+   "binder": "images/133.webp",
+   "agenda": "images/220.webp",
+   "moodboard": "images/136.webp",
+   "healing": "images/214.webp",
+   "studio": "images/131.webp",
+   "settings": "images/81.webp"
+  }
+ },
+ {
+  "id": "blue-willow",
+  "name": "Blue Willow",
+  "mood": "Blue-and-white porcelain peonies — crisp, classic and clear-headed.",
+  "mode": "light",
+  "colors": {
+   "text": "#1d2f5a",
+   "muted": "#475a80",
+   "card": "rgba(255,255,255,.82)",
+   "accent": "#2f5fa7",
+   "menu": "rgba(242,247,255,.92)",
+   "mandalaGlow": "#8fb4ec",
+   "scrim": "rgba(244,248,255,.55)"
+  },
+  "thumb": "thumbs/blue-willow.webp",
+  "backgrounds": {
+   "dashboard": "images/93.webp",
+   "academy": "images/84.webp",
+   "binder": "images/89.webp",
+   "agenda": "images/92.webp",
+   "moodboard": "images/90.webp",
+   "healing": "images/91.webp",
+   "studio": "images/56.webp",
+   "settings": "images/84.webp"
+  }
+ },
+ {
+  "id": "lavender-haze",
+  "name": "Lavender Haze",
+  "mood": "Lilac watercolor blooms, misty meadows and soft violet smoke — dreamy and soothing.",
+  "mode": "light",
+  "colors": {
+   "text": "#36284f",
+   "muted": "#5e4f78",
+   "card": "rgba(250,247,255,.80)",
+   "accent": "#6f4fae",
+   "menu": "rgba(244,239,255,.92)",
+   "mandalaGlow": "#c9b2ff",
+   "scrim": "rgba(246,242,255,.50)"
+  },
+  "thumb": "thumbs/lavender-haze.webp",
+  "backgrounds": {
+   "dashboard": "images/54.webp",
+   "academy": "images/137.webp",
+   "binder": "images/138.webp",
+   "agenda": "images/80.webp",
+   "moodboard": "images/72.webp",
+   "healing": "images/125.webp",
+   "studio": "images/142.webp",
+   "settings": "images/45.webp"
+  }
+ },
+ {
+  "id": "blush-blossom",
+  "name": "Blush Blossom",
+  "mood": "Cherry blossoms, pink cosmos and soft rose walls — tender and romantic.",
+  "mode": "light",
+  "colors": {
+   "text": "#4a2533",
+   "muted": "#734d5b",
+   "card": "rgba(255,247,250,.80)",
+   "accent": "#b34a70",
+   "menu": "rgba(255,240,246,.92)",
+   "mandalaGlow": "#ffb6cf",
+   "scrim": "rgba(255,244,248,.50)"
+  },
+  "thumb": "thumbs/blush-blossom.webp",
+  "backgrounds": {
+   "dashboard": "images/148.webp",
+   "academy": "images/63.webp",
+   "binder": "images/30.webp",
+   "agenda": "images/149.webp",
+   "moodboard": "images/96.webp",
+   "healing": "images/147.webp",
+   "studio": "images/62.webp",
+   "settings": "images/73.webp"
+  }
+ },
+ {
+  "id": "golden-hour",
+  "name": "Golden Hour",
+  "mood": "Sunset cosmos, glowing bokeh and sunny yellow daisies — warm and uplifting.",
+  "mode": "light",
+  "colors": {
+   "text": "#3d2b12",
+   "muted": "#6a5333",
+   "card": "rgba(255,250,238,.82)",
+   "accent": "#8a5a08",
+   "menu": "rgba(255,247,230,.92)",
+   "mandalaGlow": "#ffd27a",
+   "scrim": "rgba(255,248,232,.50)"
+  },
+  "thumb": "thumbs/golden-hour.webp",
+  "backgrounds": {
+   "dashboard": "images/25.webp",
+   "academy": "images/155.webp",
+   "binder": "images/153.webp",
+   "agenda": "images/154.webp",
+   "moodboard": "images/75.webp",
+   "healing": "images/221.webp",
+   "studio": "images/140.webp",
+   "settings": "images/150.webp"
+  }
+ },
+ {
+  "id": "rose-lagoon",
+  "name": "Rose Lagoon",
+  "mood": "Roses floating in sunlit teal water — deep, still and restorative.",
+  "mode": "dark",
+  "colors": {
+   "text": "#eef7f6",
+   "muted": "#b9d3d1",
+   "card": "rgba(10,40,44,.74)",
+   "accent": "#f4a3b4",
+   "menu": "rgba(8,34,38,.90)",
+   "mandalaGlow": "#7fe0d8",
+   "scrim": "rgba(5,26,30,.48)"
+  },
+  "thumb": "thumbs/rose-lagoon.webp",
+  "backgrounds": {
+   "dashboard": "images/226.webp",
+   "academy": "images/224.webp",
+   "binder": "images/227.webp",
+   "agenda": "images/225.webp",
+   "moodboard": "images/228.webp",
+   "healing": "images/07.webp",
+   "studio": "images/223.webp",
+   "settings": "images/224.webp"
+  }
+ },
+ {
+  "id": "midnight-garden",
+  "name": "Midnight Garden",
+  "mood": "Moody roses, lilies and daisies on deep shadow — rich and grounded.",
+  "mode": "dark",
+  "colors": {
+   "text": "#f5ece9",
+   "muted": "#cdbcb8",
+   "card": "rgba(22,16,24,.68)",
+   "accent": "#e8a0b0",
+   "menu": "rgba(18,12,20,.92)",
+   "mandalaGlow": "#d7a6ff",
+   "scrim": "rgba(10,6,12,.50)"
+  },
+  "thumb": "thumbs/midnight-garden.webp",
+  "backgrounds": {
+   "dashboard": "images/78.webp",
+   "academy": "images/124.webp",
+   "binder": "images/232.webp",
+   "agenda": "images/48.webp",
+   "moodboard": "images/231.webp",
+   "healing": "images/83.webp",
+   "studio": "images/162.webp",
+   "settings": "images/204.webp"
+  }
+ },
+ {
+  "id": "golden-temple",
+  "name": "Golden Temple",
+  "mood": "Gold sacred geometry, lotuses and flower-of-life on midnight navy — reverent and focused.",
+  "mode": "dark",
+  "colors": {
+   "text": "#f6ecd6",
+   "muted": "#d4c6a6",
+   "card": "rgba(10,18,40,.68)",
+   "accent": "#e3b85c",
+   "menu": "rgba(8,14,32,.92)",
+   "mandalaGlow": "#ffd27a",
+   "scrim": "rgba(4,8,22,.50)"
+  },
+  "thumb": "thumbs/golden-temple.webp",
+  "backgrounds": {
+   "dashboard": "images/166.webp",
+   "academy": "images/183.webp",
+   "binder": "images/104.webp",
+   "agenda": "images/105.webp",
+   "moodboard": "images/167.webp",
+   "healing": "images/171.webp",
+   "studio": "images/103.webp",
+   "settings": "images/173.webp"
+  }
+ },
+ {
+  "id": "cosmic-bloom",
+  "name": "Cosmic Bloom",
+  "mood": "Neon flower-of-life mandalas glowing in deep space — matches the Academy mandala's purple cosmic glass.",
+  "mode": "dark",
+  "colors": {
+   "text": "#f3eaff",
+   "muted": "#cbbbe6",
+   "card": "rgba(20,10,38,.66)",
+   "accent": "#ff8fd6",
+   "menu": "rgba(16,8,32,.92)",
+   "mandalaGlow": "#b26bff",
+   "scrim": "rgba(8,2,20,.50)"
+  },
+  "thumb": "thumbs/cosmic-bloom.webp",
+  "backgrounds": {
+   "dashboard": "images/180.webp",
+   "academy": "images/165.webp",
+   "binder": "images/181.webp",
+   "agenda": "images/174.webp",
+   "moodboard": "images/182.webp",
+   "healing": "images/172.webp",
+   "studio": "images/179.webp",
+   "settings": "images/176.webp"
+  }
+ }
+]
