@@ -314,7 +314,7 @@ const intro=()=>"Tap a name, then tap that part on the 3D model. Spin and zoom t
 
 function loop(t){if(flash>=0&&t-flashT>450){flash=-1;needs=true}
  if(spin&&model){cam.yaw+=.004;needs=true}
- const glow=cur().placed.length>0;if(needs||glow){needs=false;try{draw(t)}catch(e){console.error(e)}}
+ const glow=cur().placed.length>0;if((needs||glow)&&stage.offsetWidth){needs=false;try{draw(t)}catch(e){console.error(e)}}
  requestAnimationFrame(loop)}
 
 function apply(st){if(!st||typeof st!=="object")return;S=Object.assign(JSON.parse(JSON.stringify(DEF)),st);if(!MODELS[S.model])S.model="skeleton";

@@ -1,6 +1,6 @@
-/* One saved state object for the whole app, split into namespaces so each part keeps its own data:
-   h = dashboard/binder/agenda/settings (host), m = Academy mandala progress, j = My Healing Journey (private),
-   c = Label the Cell, a = 3D anatomy.  Each part talks to its own window.__xB bridge. */
+/* One saved state object for the whole app, split into sections (all on this device only):
+   h = dashboard/binder/agenda/settings, m = Academy progress, j = My Healing Journey (private),
+   c = Label the Cell, a = 3D anatomy. */
 (function(){
   var R = window.hatchWidget, P = null, C = null, last = {}, K = ['h','m','j','c','a'];
   function root(){

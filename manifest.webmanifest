@@ -1,7 +1,7 @@
 {
  "name": "The Wisdom Well",
  "short_name": "Wisdom Well",
- "description": "Your study library, Academy, Goals Binder and journal, saved on your phone and working offline.",
+ "description": "A free study library, Academy, Goals Binder and journal. Everything you save stays on your own device and works offline.",
  "id": "./",
  "start_url": "./",
  "scope": "./",

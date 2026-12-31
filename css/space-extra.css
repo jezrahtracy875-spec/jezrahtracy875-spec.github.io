@@ -1,0 +1,148 @@
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #eee;
+  font-family: -apple-system, system-ui, sans-serif;
+}
+
+/* Notebook callouts in the lesson reader ("📓 Notebook Setup",
+   "📓 Write this down", "📓 Notebook Summary"): warm paper with a
+   gold edge, so what to write in the subject notebook stands out
+   from the reading on every theme. */
+#ww #reader .ww-notebook {
+  margin: 1.1em 0;
+  padding: 14px 16px 8px;
+  border: 1.5px solid #d8b56a;
+  border-radius: 14px;
+  background: rgba(255, 251, 235, 0.94);
+  color: #463a5e;
+  box-shadow: 0 2px 10px rgba(91, 58, 140, 0.12);
+}
+#ww #reader .ww-notebook .ww-nb-title {
+  margin: 0 0 0.5em;
+  font-size: 1.05em;
+  color: #5b3a8c;
+}
+#ww #reader .ww-notebook p {
+  margin: 0.45em 0;
+}
+#ww #reader .ww-notebook ul {
+  margin: 0.4em 0 0.7em;
+  padding-left: 1.3em;
+}
+#ww #reader .ww-notebook li {
+  margin: 0.35em 0;
+}
+
+/* Agenda to-do links: the item's words are tappable (the checkbox
+   still checks off directly), a chevron says so, and tapping opens
+   the choice sheet — completed, or go to it. */
+.ww-ag-row {
+  cursor: pointer;
+}
+/* The dashboard agenda card stretches its text input with flex:1,
+   which also stretched the checkboxes; keep them checkbox-sized so
+   the item's words get the room. */
+.ww-ag-row input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+}
+.ww-ag-words {
+  flex: 1;
+  min-width: 0;
+  border-radius: 8px;
+}
+.ww-ag-words:focus-visible {
+  outline: 2px solid #a684d1;
+  outline-offset: 2px;
+}
+.ww-ag-chev {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-left: auto;
+  padding-left: 6px;
+  font-size: 20px;
+  line-height: 1;
+  color: #a684d1;
+}
+.ww-ag-hint {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--soft, #8577a3);
+}
+.ww-ag-flash {
+  outline: 2px solid #d8b56a !important;
+  outline-offset: 3px;
+  border-radius: 12px;
+  transition: outline-color 0.4s ease;
+}
+.ww-ag-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  background: rgba(40, 28, 60, 0.36);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+}
+@media (min-width: 640px) {
+  .ww-ag-overlay {
+    align-items: center;
+  }
+}
+.ww-ag-card {
+  background: rgba(252, 248, 255, 0.98);
+  color: #463a5e;
+  border: 1px solid #d8b56a;
+  border-radius: 22px;
+  padding: 20px;
+  width: 100%;
+  max-width: 420px;
+  font-family: -apple-system, system-ui, sans-serif;
+  box-shadow: 0 16px 40px rgba(60, 40, 90, 0.3);
+}
+.ww-ag-q {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.ww-ag-item {
+  margin: 8px 0 16px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #6d5b8f;
+}
+.ww-ag-btn {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 10px;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font: 600 16px -apple-system, system-ui, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+.ww-ag-go-btn {
+  border: 1px solid #a684d1;
+  background: #b9a3e3;
+  color: #2e2145;
+}
+.ww-ag-done-btn {
+  border: 1px solid #7fb98e;
+  background: #e3f2e6;
+  color: #23402c;
+}
+.ww-ag-cancel-btn {
+  border: 1px solid #d9cdea;
+  background: #fff;
+  color: #463a5e;
+  text-align: center;
+  min-height: 48px;
+}
